@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="DataSourcePerFileMappings">
+    <file url="file://$APPLICATION_CONFIG_DIR$/consoles/db/685a35ae-76fe-4488-8ebf-855884502937/console.js" value="685a35ae-76fe-4488-8ebf-855884502937" />
+    <file url="file://$APPLICATION_CONFIG_DIR$/consoles/db/685a35ae-76fe-4488-8ebf-855884502937/console_1.js" value="685a35ae-76fe-4488-8ebf-855884502937" />
+    <file url="file://$APPLICATION_CONFIG_DIR$/consoles/db/685a35ae-76fe-4488-8ebf-855884502937/console_2.js" value="685a35ae-76fe-4488-8ebf-855884502937" />
+    <file url="file://$APPLICATION_CONFIG_DIR$/consoles/db/ceca8970-fa19-4eee-b8c6-40b9f2c5dc76/console.sql" value="ceca8970-fa19-4eee-b8c6-40b9f2c5dc76" />
+    <file url="file://$APPLICATION_CONFIG_DIR$/consoles/db/ceca8970-fa19-4eee-b8c6-40b9f2c5dc76/console_1.sql" value="ceca8970-fa19-4eee-b8c6-40b9f2c5dc76" />
+    <file url="file://$APPLICATION_CONFIG_DIR$/consoles/db/ceca8970-fa19-4eee-b8c6-40b9f2c5dc76/console_2.sql" value="ceca8970-fa19-4eee-b8c6-40b9f2c5dc76" />
+    <file url="file://$APPLICATION_CONFIG_DIR$/consoles/db/ceca8970-fa19-4eee-b8c6-40b9f2c5dc76/console_4.sql" value="ceca8970-fa19-4eee-b8c6-40b9f2c5dc76" />
+  </component>
+</project>
